@@ -11,6 +11,7 @@ let package = Package(
     targets: [
         .executableTarget(name: "KoboCapture", dependencies: [
             .product(name: "ArgumentParser", package: "swift-argument-parser")
-        ])
+        ]),
+        .testTarget(name: "KoboCaptureTests", dependencies: ["KoboCapture"])
     ]
 )

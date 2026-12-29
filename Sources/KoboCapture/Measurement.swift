@@ -10,8 +10,7 @@ private enum MeasurementError: String, LocalizedError {
     var errorDescription: String? { rawValue }
 }
 
-private struct Thumbnail {
-    // 探測用的候選設定。實際採用的參數由實機量測決定。
+struct Thumbnail {
     static let side = 256
     static let tile = 16
     let pixels: [UInt8]
